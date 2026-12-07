@@ -1,7 +1,7 @@
 # Mis finanzas (Flutter + Hive)
 
 - **Autor:** Jaziel Arroyo Vélez
-- **Curso y sección:** TU_CURSO
+- **Curso y sección:** COMP 2850
 - **Propósito:** aplicación móvil educativa y local para registrar ingresos y gastos, definir un presupuesto mensual y analizar gastos por categoría. Los datos se guardan en el dispositivo con Hive y funcionan sin red.
 
 ## Funciones implementadas
