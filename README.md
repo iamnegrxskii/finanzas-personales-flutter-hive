@@ -82,7 +82,7 @@ Registro de pruebas manuales: [docs/pruebas-manuales.md](docs/pruebas-manuales.m
 Sin sincronización, respaldo, cifrado ni renombrar/eliminar categorías. Mejoras: exportar CSV, gastos recurrentes, múltiples cuentas, respaldo.
 
 ## Créditos y fuentes
-Basado en el tutorial «Tutorial de finanzas personales con Flutter y Hive» y su implementación de referencia. Documentación de Flutter, Hive y hive_flutter. _(Indica aquí cualquier ayuda adicional utilizada, incluida asistencia de IA.)_
+Basado en el tutorial «Tutorial de finanzas personales con Flutter y Hive» y su implementación de referencia. Documentación de Flutter, Hive y hive_flutter. 
 
 ## Entrega
 - Video: _(enlace no listado)_
