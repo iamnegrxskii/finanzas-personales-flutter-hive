@@ -29,7 +29,7 @@
 
 ## Instalación desde un clon limpio
 ```bash
-git clone https://github.com/TU_USUARIO/finanzas-personales-flutter-hive.git
+git clone https://github.com/iamnegrxskii/finanzas-personales-flutter-hive.git
 cd finanzas-personales-flutter-hive
 flutter pub get
 flutter run
